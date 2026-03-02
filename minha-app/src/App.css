@@ -1,0 +1,14 @@
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 0;
+background-color: #f9f9f9;
+}
+
+h1, h2 {
+color: #ff0000; /* Vermelho padrão SENAI */
+}
+
+button:hover {
+background-color: #0056b3;
+}
